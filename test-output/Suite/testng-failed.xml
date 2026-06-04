@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="system.Pin">
+        <methods>
+          <include name="Test_009"/>
+          <include name="Test_0010"/>
+        </methods>
+      </class> <!-- system.Pin -->
+      <class name="functional.Login">
+        <methods>
+          <include name="Test_006"/>
+        </methods>
+      </class> <!-- functional.Login -->
+      <class name="system.Leave">
+        <methods>
+          <include name="Test_008"/>
+          <include name="Test_007"/>
+        </methods>
+      </class> <!-- system.Leave -->
+      <class name="functional.HomePage">
+        <methods>
+          <include name="Test_003"/>
+        </methods>
+      </class> <!-- functional.HomePage -->
+      <class name="functional.Admin">
+        <methods>
+          <include name="Test_001"/>
+          <include name="Test_002"/>
+        </methods>
+      </class> <!-- functional.Admin -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
